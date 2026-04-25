@@ -33,6 +33,3 @@ Two new per-user preference settings were added (accessible from the user profil
 
 # 7. Automatic "Stop Timer" Webhook Before Alarm
 When a timer has 3 seconds remaining and the screen/tab is active, the frontend proactively fires a stopped timer webhook. This allows an external automation (e.g. Home Assistant) to silence a connected alarm at other locations before it rings.
-
-# 8. Stable recipe_instruction Row Identity
-Recipe instructions now preserve their database row IDs across saves (instead of being deleted and re-inserted). This ensures timer IDs embedded in webhook payloads remain valid even after the recipe is saved.
