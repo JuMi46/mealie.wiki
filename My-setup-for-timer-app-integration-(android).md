@@ -20,7 +20,7 @@ Local variable payload -> local variable json.
 
 # 2. Mealie Webhooks
 * I have three webhooks saved, one for each Timer Event (Started, Updated, Stopped).
-* Webhook url is for MacroDroid on my phone. Copy the link from MacroDroid containing your own device-id and webhook identifier.
+* Webhook url is for MacroDroid on my phone. Copy the Webhook url from MacroDroid containing your own device-id and webhook identifier.
 * Deep Link is disabled.
 
 # 3. Timer app settings
