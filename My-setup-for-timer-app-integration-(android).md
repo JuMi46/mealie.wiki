@@ -26,3 +26,5 @@ Local variable payload -> local variable json.
 # 3. Timer app settings
 * Link button text (default): Open Recipe
 * Allow Intent communication: Enabled
+
+[Link to my timer app](https://github.com/JuMi46/Timer)
